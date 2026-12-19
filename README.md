@@ -7,7 +7,7 @@
 And add sanity in your world, don't worry, we added Almond Water :)
 Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 ## available on
-**<br>1.20.1 forge<br>1.21.1 neoforge<br>1.21.8 neoforge** 
+**1.20.1 forge<br>1.21.1 neoforge<br>1.21.8 neoforge** 
 # Download
 <br>CurseForge - https://www.curseforge.com/minecraft/mc-mods/monsters-from-the-backrooms
 
