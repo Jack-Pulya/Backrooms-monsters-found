@@ -4,7 +4,7 @@
 And add sanity in your world, dont worry, we add almound water :)
 Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 
-**We have 19 monster models and 16 types of monsters** <br> # list:
+**We have 19 monster models and 16 types of monsters** <br> **list:
 <br>Bacteria
 <img width="960" height="540" alt="2026-12-19_17 42 15" src="https://github.com/user-attachments/assets/3511a926-cd8c-4068-a4ec-a95db86847d1" />
 <br>Hound
