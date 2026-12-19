@@ -5,9 +5,9 @@ And add sanity in your world, dont worry, we add almound water :)
 
 **Authors:**
 Jack_Pulya (Creator, Lead Dev & Coding)
-BxxB (3D Modeling & Sound)
-ShwarzX (3D Modeling & Sound)
-PixelPanda23 (Textures & Testing)
-Art56 (Textures)
-XxxB (Icons & UI)
+<br>BxxB (3D Modeling & Sound)
+<br>ShwarzX (3D Modeling & Sound)
+<br>PixelPanda23 (Textures & Testing)
+<br>Art56 (Textures)
+<br>XxxB (Icons & UI)
 
