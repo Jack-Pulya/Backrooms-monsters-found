@@ -11,7 +11,7 @@ Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 <br>CurseForge - https://www.curseforge.com/minecraft/mc-mods/monsters-from-the-backrooms
 <br>Modrinth - https://modrinth.com/mod/monsters-from-the-backrooms
 
-**We have 19 monster models and 16 types of monsters**
+**We have 20 monster models and 16 types of monsters**
 ## Monsters list: 
 <br>Bacteria
 <img width="960" height="540" alt="2026-12-19_17 42 15" src="https://github.com/user-attachments/assets/3511a926-cd8c-4068-a4ec-a95db86847d1" />
@@ -55,10 +55,10 @@ Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 <br><img width="960" height="540" alt="2026-12-19_17 48 47" src="https://github.com/user-attachments/assets/0905d2b4-7815-4954-8066-0d8fcb750d45" />
 ## End of the item list
 # Authors:
-## <br>Jack_Pulya (Creator, Lead Dev & Coding)
-## <br>BxxB (3D Modeling & Sound)
-## <br>ShwarzX (3D Modeling & Sound)
-## <br>PixelPanda23 (Textures & Testing)
-## <br>Art56 (Textures)
-## <br>XxxB (Icons & UI)
+**<br>Jack_Pulya (Creator, Lead Dev & Coding)**
+**<br>BxxB (3D Modeling & Sound)**
+**<br>ShwarzX (3D Modeling & Sound)**
+**<br>PixelPanda23 (Textures & Testing)**
+**<br>Art56 (Textures)**
+**<br>XxxB (Icons & UI)**
 
