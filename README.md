@@ -1,7 +1,7 @@
 # Backrooms: Monsters Found
 ## What is mod about?
 
-**Archive B.E.A.C.O.N:** Check out entity stats, lore, and survival guides on our [Official Wiki]([https://github.com](https://github.com/Jack-Pulya/Backrooms-monsters-found/wiki)).
+**Archive B.E.A.C.O.N:** Check out entity stats, lore, and survival guides on our [Official Wiki](https://github.com/Jack-Pulya/Backrooms-monsters-found/wiki).
 
 **Hello everyone! The "Backrooms: Monsters found" mod adds 16 high-quality monsters from our beloved Backrooms.
 And add sanity in your world, don't worry, we added Almond Water :)
