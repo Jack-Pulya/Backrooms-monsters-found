@@ -4,6 +4,10 @@
 And add sanity in your world, dont worry, we add almound water :)
 Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 
+# Download
+CurseForge - https://www.curseforge.com/minecraft/mc-mods/monsters-from-the-backrooms
+Modrinth - https://modrinth.com/mod/monsters-from-the-backrooms
+
 **We have 19 monster models and 16 types of monsters**
 ## Monsters list: 
 <br>Bacteria
