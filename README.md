@@ -1,2 +1,5 @@
 ## Backrooms: Monsters Found
-Backrooms: Monsters Found adds 16 new monsters to Minecraft 1.20.1, 1.21.1, and 1.21.8 - now your map won't feel empty!
+**What is mod about?**
+Hello everyone! The "Backrooms: Monsters found" mod adds 16 high-quality monsters from our beloved Backrooms.
+And add sanity in your world, dont worry, we add almound water :)
+
