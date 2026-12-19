@@ -1,7 +1,7 @@
 # Backrooms: Monsters Found
 ## What is mod about?
 **Hello everyone! The "Backrooms: Monsters found" mod adds 16 high-quality monsters from our beloved Backrooms.
-And add sanity in your world, dont worry, we add almound water :)
+And add sanity in your world, don't worry, we added Almond Water :)
 Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 ## available on <br>1.20.1 forge<br>1.21.1 neoforge<br>1.21.8 neoforge 
 # Download
@@ -18,7 +18,7 @@ Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 <br><img width="960" height="540" alt="2026-12-19_17 42 53" src="https://github.com/user-attachments/assets/7ec443ce-2933-470d-8737-d00eef8d9af3" />
 <br>Clump
 <br><img width="960" height="540" alt="2026-12-19_17 43 00" src="https://github.com/user-attachments/assets/2443b220-3ce6-4ef4-b0a5-b1a89e2d3b3d" />
-<br>Skin Stealer
+<br>Skin Stealer and stalker
 <br><img width="960" height="540" alt="2026-12-19_17 43 21" src="https://github.com/user-attachments/assets/d2849b37-8f43-49f4-9a21-761f145183d7" />
 <br>smiler
 <br><img width="960" height="540" alt="2026-12-19_17 43 35" src="https://github.com/user-attachments/assets/6b9abf66-fc86-425c-bfa7-2170dfd206c1" />
@@ -34,7 +34,7 @@ Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 <br><img width="960" height="540" alt="2026-12-19_17 47 10" src="https://github.com/user-attachments/assets/d587701f-e4df-4e11-a59f-a3bd39d54901" />
 <br><img width="960" height="540" alt="2026-12-19_17 47 05" src="https://github.com/user-attachments/assets/a0e06d8c-b193-4542-b792-09506bfb78e0" />
 <br><img width="960" height="540" alt="2026-12-19_17 47 00" src="https://github.com/user-attachments/assets/0d003d1b-9a61-49dd-bf79-c1d6fc54f962" />
-<br>The librarin
+<br>The Librarian
 <br><img width="960" height="540" alt="2026-12-19_17 47 28" src="https://github.com/user-attachments/assets/e9faaa2a-6c12-4378-ad0f-016739f8403c" />
 <br>Animation
 <br><img width="960" height="540" alt="2026-12-19_17 47 35" src="https://github.com/user-attachments/assets/1fe2b687-0ed6-401b-a135-8078fc9f041e" />
@@ -42,6 +42,8 @@ Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 <br><img width="960" height="540" alt="2026-12-19_17 47 51" src="https://github.com/user-attachments/assets/6e3a01aa-ba6b-4f40-8e0e-47d66c4bc1da" />
 <br>Needlelimbs
 <br><img width="960" height="540" alt="2026-12-19_17 48 16" src="https://github.com/user-attachments/assets/ba221b45-6c96-4058-9952-99b0438f4fef" />
+<br>Wretches
+<br><img width="1920" height="1080" alt="2026-12-19_18 30 41" src="https://github.com/user-attachments/assets/40ba9d4e-c3a1-4239-9621-968f78064bea" />
 ## End of the monsters list
 ## Item list:
 <br>Toy for Kitty
