@@ -4,7 +4,7 @@ Hello everyone! The "Backrooms: Monsters found" mod adds 16 high-quality monster
 And add sanity in your world, dont worry, we add almound water :)
 
 **Authors:**
-Jack_Pulya (Creator, Lead Dev & Coding)
+<br>Jack_Pulya (Creator, Lead Dev & Coding)
 <br>BxxB (3D Modeling & Sound)
 <br>ShwarzX (3D Modeling & Sound)
 <br>PixelPanda23 (Textures & Testing)
