@@ -55,7 +55,9 @@ Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 <br>Almond water
 <br><img width="960" height="540" alt="2026-12-19_17 48 47" src="https://github.com/user-attachments/assets/0905d2b4-7815-4954-8066-0d8fcb750d45" />
 ## End of the item list
+
 # Authors:
+
 **<br>Jack_Pulya (Creator, Lead Dev & Coding)**
 **<br>BxxB (3D Modeling & Sound)**
 **<br>ShwarzX (3D Modeling & Sound)**
