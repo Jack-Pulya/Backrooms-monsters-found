@@ -5,7 +5,7 @@ And add sanity in your world, dont worry, we add almound water :)
 Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 
 **We have 19 monster models and 16 types of monsters**
-## list: 
+## Monsters list: 
 <br>Bacteria
 <img width="960" height="540" alt="2026-12-19_17 42 15" src="https://github.com/user-attachments/assets/3511a926-cd8c-4068-a4ec-a95db86847d1" />
 <br>Hound
@@ -38,10 +38,13 @@ Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 <br><img width="960" height="540" alt="2026-12-19_17 47 51" src="https://github.com/user-attachments/assets/6e3a01aa-ba6b-4f40-8e0e-47d66c4bc1da" />
 <br>Needlelimbs
 <br><img width="960" height="540" alt="2026-12-19_17 48 16" src="https://github.com/user-attachments/assets/ba221b45-6c96-4058-9952-99b0438f4fef" />
+## End of the monsters list
+## Item list:
 <br>Toy for Kitty
 <br><img width="960" height="540" alt="2026-12-19_17 48 33" src="https://github.com/user-attachments/assets/b68679f0-8599-4759-a5e6-fb5e23fa07db" />
 <br>Almond water
 <br><img width="960" height="540" alt="2026-12-19_17 48 47" src="https://github.com/user-attachments/assets/0905d2b4-7815-4954-8066-0d8fcb750d45" />
+## End of the item list
 <br>**Authors:**
 <br>Jack_Pulya (Creator, Lead Dev & Coding)
 <br>BxxB (3D Modeling & Sound)
