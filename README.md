@@ -25,7 +25,7 @@ Add sanity in your world, don't worry, we added Almond Water :)<br>Instructions 
 > * **Mod loader & version** (**Forge** or **NeoForge** only)
 > * **Full list of other installed mods**
 >
-> **Important Note on Fabric:** There is **no official Fabric version** of this mod. If you use third-party tools (such as Sinytra Connector) to run the Forge version on Fabric, **we are not responsible** for any bugs or crashes caused by that process.
+> **Important Note on Fabric:** There is **no official Fabric version** of this mod. If you use third-party tools (such as Kilt) to run the Forge version on Fabric, **we are not responsible** for any bugs or crashes caused by that process.
 
 # models and types
 **We have 20 monster models and 16 types of monsters**
