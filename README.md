@@ -4,7 +4,7 @@
 **Archive B.E.A.C.O.N:** Check out entity stats, lore, and survival guides on our [Official Wiki](https://github.com/Jack-Pulya/Backrooms-monsters-found/wiki).
 
 **Hello everyone! The "Backrooms: Monsters found" mod adds 16 high-quality monsters from our beloved Backrooms.
-Add sanity in your world, don't worry, we added Almond Water :) 
+Add sanity in your world, don't worry, we added Almond Water :)<br>Instructions on how to configure the mod can be found in `WIKI` under the section `02. Sanity System`.
 <br>Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 ## Coming soon on
 **1.20.1 forge<br>1.21.1 neoforge<br>1.21.8 neoforge** 
