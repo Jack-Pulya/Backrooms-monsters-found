@@ -14,48 +14,21 @@ Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
 <br>Modrinth - https://modrinth.com/mod/monsters-from-the-backrooms
 # models and types
 **We have 20 monster models and 16 types of monsters**
-## Monsters list: 
-<br>Bacteria
-<img width="960" height="540" alt="2026-12-19_17 42 15" src="https://github.com/user-attachments/assets/3511a926-cd8c-4068-a4ec-a95db86847d1" />
-<br>Hound
-<br><img width="960" height="540" alt="2026-12-19_17 42 45" src="https://github.com/user-attachments/assets/3756f39f-3069-48c8-bff6-bf644eb7c53a" />
-<br>Partygoer
-<br><img width="960" height="540" alt="2026-12-19_17 42 53" src="https://github.com/user-attachments/assets/7ec443ce-2933-470d-8737-d00eef8d9af3" />
-<br>Clump
-<br><img width="960" height="540" alt="2026-12-19_17 43 00" src="https://github.com/user-attachments/assets/2443b220-3ce6-4ef4-b0a5-b1a89e2d3b3d" />
-<br>Skin Stealer and stalker
-<br><img width="960" height="540" alt="2026-12-19_17 43 21" src="https://github.com/user-attachments/assets/d2849b37-8f43-49f4-9a21-761f145183d7" />
-<br>smiler
-<br><img width="960" height="540" alt="2026-12-19_17 43 35" src="https://github.com/user-attachments/assets/6b9abf66-fc86-425c-bfa7-2170dfd206c1" />
-<br>Facelings
-<br><img width="960" height="540" alt="2026-12-19_17 45 04" src="https://github.com/user-attachments/assets/66957d0d-14a0-45da-850c-c1c1bc1b5331" />
-<br>Kitty
-<br><img width="960" height="540" alt="2026-12-19_17 45 18" src="https://github.com/user-attachments/assets/0af0c942-b8b9-491a-81c5-ef78c2b9ebbe" />
-<br>Scientist
-<br><img width="960" height="540" alt="2026-12-19_17 45 27" src="https://github.com/user-attachments/assets/d0fca87e-3de7-48bd-a700-85b8a04f83f1" />
-<br>DeathMoth (Female)
-<br><img width="960" height="540" alt="2026-12-19_17 45 59" src="https://github.com/user-attachments/assets/4d6f298a-cb15-4a45-9467-c27bed6b5213" />
-<br>Still lifes
-<br><img width="960" height="540" alt="2026-12-19_17 47 10" src="https://github.com/user-attachments/assets/d587701f-e4df-4e11-a59f-a3bd39d54901" />
-<br><img width="960" height="540" alt="2026-12-19_17 47 05" src="https://github.com/user-attachments/assets/a0e06d8c-b193-4542-b792-09506bfb78e0" />
-<br><img width="960" height="540" alt="2026-12-19_17 47 00" src="https://github.com/user-attachments/assets/0d003d1b-9a61-49dd-bf79-c1d6fc54f962" />
-<br>The Librarian
-<br><img width="960" height="540" alt="2026-12-19_17 47 28" src="https://github.com/user-attachments/assets/e9faaa2a-6c12-4378-ad0f-016739f8403c" />
-<br>Animation
-<br><img width="960" height="540" alt="2026-12-19_17 47 35" src="https://github.com/user-attachments/assets/1fe2b687-0ed6-401b-a135-8078fc9f041e" />
-<br>Deathrat
-<br><img width="960" height="540" alt="2026-12-19_17 47 51" src="https://github.com/user-attachments/assets/6e3a01aa-ba6b-4f40-8e0e-47d66c4bc1da" />
-<br>Needlelimbs
-<br><img width="960" height="540" alt="2026-12-19_17 48 16" src="https://github.com/user-attachments/assets/ba221b45-6c96-4058-9952-99b0438f4fef" />
-<br>Wretches
-<br><img width="1920" height="1080" alt="2026-12-19_18 30 41" src="https://github.com/user-attachments/assets/40ba9d4e-c3a1-4239-9621-968f78064bea" />
-## End of the monsters list
-## Item list:
-<br>Toy for Kitty
-<br><img width="960" height="540" alt="2026-12-19_17 48 33" src="https://github.com/user-attachments/assets/b68679f0-8599-4759-a5e6-fb5e23fa07db" />
-<br>Almond water
-<br><img width="960" height="540" alt="2026-12-19_17 48 47" src="https://github.com/user-attachments/assets/0905d2b4-7815-4954-8066-0d8fcb750d45" />
-## End of the item list
+# Registered Entities
+
+| | |
+| :---: | :---: |
+| **Bacteria**<br><img width="380" alt="Bacteria" src="https://github.com/user-attachments/assets/b6b5d0d7-7aeb-4401-978e-d184629864fb" /> | **Hound**<br><img width="380" alt="Hound" src="https://github.com/user-attachments/assets/1fa4b8b0-6f5c-4426-bf47-933714c2c10b" /> |
+| **Partygoer**<br><img width="380" alt="Partygoer" src="https://github.com/user-attachments/assets/62916dd0-8777-4eaa-8311-595202e2eaa7" /> | **Clump**<br><img width="380" alt="Clump" src="https://github.com/user-attachments/assets/eadb2ee9-a23f-4ad7-9266-9f76fd64f9a8" /> |
+| **Skin Stealer**<br><img width="380" alt="Skin Stealer" src="https://github.com/user-attachments/assets/3a2db1f6-872b-45c9-9d4e-60e543c5544f" /> | **Stalker**<br><img width="380" alt="Stalker" src="https://github.com/user-attachments/assets/ca15236c-3f81-4377-b315-723e600e55a0" /> |
+| **Smiler**<br><img width="380" alt="Smiler" src="https://github.com/user-attachments/assets/0dcc8d48-0301-44ca-9cdb-0d3172f5e7ad" /> | **Smiler (Darkness)**<br><img width="380" alt="Smiler Dark" src="https://github.com/user-attachments/assets/c120f3d6-5e38-488f-bcb4-efdf4df9ec42" /> |
+| **Facelings**<br><img width="380" alt="Facelings" src="https://github.com/user-attachments/assets/dffd5884-3a74-4bee-93bb-a87004cac9fa" /> | **Kitty**<br><img width="380" alt="Kitty" src="https://github.com/user-attachments/assets/9b3f3ae7-6843-485f-aaca-2b5ca70e1d58" /> |
+| **Scientist**<br><img width="380" alt="Scientist" src="https://github.com/user-attachments/assets/6a48b1c7-9204-4ecf-b442-699708378de0" /> | **DeathMoth (Female)**<br><img width="380" alt="DeathMoth" src="https://github.com/user-attachments/assets/1fc7b991-17b4-45a6-8d1f-d50db5413811" /> |
+| **Still Lifes**<br><img width="380" alt="Still Lifes" src="https://github.com/user-attachments/assets/901da661-bcc4-49d8-8c4c-f475fd84fdba" /> | **The Librarian**<br><img width="380" alt="The Librarian" src="https://github.com/user-attachments/assets/d0d5927b-853b-43ad-a590-fca63e5351a7" /> |
+| **Animation**<br><img width="380" alt="Animation" src="https://github.com/user-attachments/assets/8aff66b8-056a-4e5b-8b22-f16c9fda5f60" /> | **Deathrat**<br><img width="380" alt="Deathrat" src="https://github.com/user-attachments/assets/79e6e919-3101-458d-bc5f-9ce0ab2eb17c" /> |
+| **Needlelimbs**<br><img width="380" alt="Needlelimbs" src="https://github.com/user-attachments/assets/d5203454-9a90-4d75-a03d-b1ba3c548c77" /> | **Wretches**<br><img width="380" alt="Wretches" src="https://github.com/user-attachments/assets/fb2a038a-a770-45a6-a9fe-fa82ec2ba596" /> |
+
+ **End of registered entities**
 
 # Authors:
 
