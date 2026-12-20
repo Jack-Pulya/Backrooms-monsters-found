@@ -4,13 +4,12 @@
 **Archive B.E.A.C.O.N:** Check out entity stats, lore, and survival guides on our [Official Wiki](https://github.com/Jack-Pulya/Backrooms-monsters-found/wiki).
 
 **Hello everyone! The "Backrooms: Monsters found" mod adds 16 high-quality monsters from our beloved Backrooms.
-And add sanity in your world, don't worry, we added Almond Water :) 
-Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
-## available on
+Add sanity in your world, don't worry, we added Almond Water :) 
+<br>Backrooms: Monsters Found is the new name of Monsters from the backrooms!**
+## Coming soon on
 **1.20.1 forge<br>1.21.1 neoforge<br>1.21.8 neoforge** 
 # Download
-<br>CurseForge - https://www.curseforge.com/minecraft/mc-mods/monsters-from-the-backrooms
-
+**<br>Coming soon, download old version:**<br>CurseForge - https://www.curseforge.com/minecraft/mc-mods/monsters-from-the-backrooms
 <br>Modrinth - https://modrinth.com/mod/monsters-from-the-backrooms
 # models and types
 **We have 20 monster models and 16 types of monsters**
