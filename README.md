@@ -11,6 +11,22 @@ Add sanity in your world, don't worry, we added Almond Water :)<br>Instructions 
 # Download
 **<br>Coming soon, download old version:**<br>CurseForge - https://www.curseforge.com/minecraft/mc-mods/monsters-from-the-backrooms
 <br>Modrinth - https://modrinth.com/mod/monsters-from-the-backrooms
+
+#
+
+> [!WARNING]
+> **Version 2.0.0 Notice & Bug Reporting**
+>
+> Please keep in mind that **v2.0.0** includes experimental features, so bugs may occur. If you encounter any issues, please head over to the **[Issues](https://github.com/Jack-Pulya/Backrooms-monsters-found/issues)** tab and submit a report.
+>
+> **When submitting a report, please include:**
+> * **Minecraft version** (e.g., `1.20.1`)
+> * **Mod version** (e.g., `2.0.0`)
+> * **Mod loader & version** (**Forge** or **NeoForge** only)
+> * **Full list of other installed mods**
+>
+> **Important Note on Fabric:** There is **no official Fabric version** of this mod. If you use third-party tools (such as Sinytra Connector) to run the Forge version on Fabric, **we are not responsible** for any bugs or crashes caused by that process.
+
 # models and types
 **We have 20 monster models and 16 types of monsters**
 # Registered Entities
@@ -37,4 +53,3 @@ Add sanity in your world, don't worry, we added Almond Water :)<br>Instructions 
 **<br>PixelPanda23 (Textures & Testing)**
 **<br>Art56 (Textures)**
 **<br>XxxB (Icons & UI)**
-
